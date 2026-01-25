@@ -49,7 +49,7 @@ political_decisions = {
 		}
 		
 		allow = {
-			military_score = 1
+			military_score = 5
 		}
 		
 		effect = {
@@ -76,7 +76,7 @@ political_decisions = {
 		
 		allow = {
 			battleship_column_doctrine = 1
-			military_score = 1
+			military_score = 5
 		}
 		
 		effect = {
@@ -163,6 +163,7 @@ political_decisions = {
 			owns = 2582
 			owns = 827
 			owns = 826
+			state_n_government = 1
 			OR = {
 				is_secondary_power = yes
 				is_greater_power = yes
