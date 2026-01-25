@@ -911,10 +911,19 @@ political_decisions = {
 		picture = form_italy
 		potential = {
 			is_culture_group = italian
-			NOT = {
-				exists = ITA
-				has_global_flag = italian_call_to_union
-				has_global_flag = garibaldi_redshirts
+			OR = {
+				NOT = {
+					exists = ITA
+					tag = VEN
+					has_global_flag = italian_call_to_union
+					has_global_flag = garibaldi_redshirts
+				}
+				NOT = {
+					exists = ITA
+					has_country_flag = claim_candia_aegeans
+					has_global_flag = italian_call_to_union
+					has_global_flag = garibaldi_redshirts
+				}
 			}
 		}
 		
@@ -994,7 +1003,6 @@ political_decisions = {
 				tag = CRS
 				tag = TRE
 				tag = LOM
-				tag = VEN
 				tag = RMG
 				tag = SRD
 				tag = SYC
