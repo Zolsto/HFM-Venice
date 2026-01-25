@@ -47,11 +47,7 @@ political_decisions = {
 		}
 		
 		allow = {
-			military_score = 10
-			OR = 	{
-				war_policy = jingoism
-				war_policy = pro_military
-			}
+			military_score = 5
 		}
 		
 		effect = {
@@ -59,6 +55,7 @@ political_decisions = {
 			  prestige = 5
 			  727 = { add_core = VEN }
 			  728 = { add_core = VEN }
+			  742 = { add_core = VEN }
 			  badboy = 3
 		}
 
@@ -76,11 +73,7 @@ political_decisions = {
 		
 		allow = {
 			battleship_column_doctrine = 1
-			military_score = 20
-			OR = 	{
-				war_policy = jingoism
-				war_policy = pro_military
-			}
+			military_score = 5
 		}
 		
 		effect = {
@@ -116,6 +109,7 @@ political_decisions = {
 			owns = 780
 			owns = 2582
 			owns = 827
+			owns = 826
 			nationalism_n_imperialism = 1
 			OR = {
                 war_policy = jingoism
@@ -137,23 +131,56 @@ political_decisions = {
 		}
 	}
 
-	claim_ciprus = {
-		picture = "claim_ciprus"
+	claim_morea = {
+		picture = "claim_morea"
 		potential = {
-			NOT = { has_country_flag = claim_ciprus }
+			NOT = { has_country_flag = claim_morea }
+			has_country_flag = claim_candia_aegeans
 			tag = VEN
 		}
 
 		allow = {
+			OR = {
+                war_policy = jingoism
+                war_policy = pro_military
+            }
+			great_power = yes
+			owns = 827
+			owns = 826
+			owns = 847
+			owns = 848
+			revolution_n_counterrevolution = 1
+		}
+
+		effect = {
+			badboy = 6
+			prestige = 10
+			set_country_flag = claim_morea
+			841 = { add_core = VEN }
+			839 = { add_core = VEN }
+			842 = { add_core = VEN }
+			840 = { add_core = VEN }
+		}
+	}
+
+	claim_ciprus = {
+		picture = "claim_ciprus"
+		potential = {
+			NOT = { has_country_flag = claim_ciprus }
+			has_country_flag = claim_candia_aegeans
+			tag = VEN
+		}
+
+		allow = {
+			OR = {
+                war_policy = jingoism
+                war_policy = pro_military
+            }
 			great_power = yes
 			owns = 847
 			owns = 848
 			iron_steamers = 1
 			nationalism_n_imperialism = 1
-			OR = {
-                war_policy = jingoism
-                war_policy = pro_military
-            }
 		}
 
 		effect = {
