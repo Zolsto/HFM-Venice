@@ -1,7 +1,9 @@
 # Less Historical Flavour Mod
 This is a fork of HFM where I want to add flavour to some countries (namely Venice, Babylon and Byzanthium).
 
-Current Version: 0
+Current Version: 0.1
+
+First decisions for Venice: expand the merchant republic into the Aegean Sea to reclaim the old glory!
 
 How to download and install:
 1. Click the green "Code" button on top
